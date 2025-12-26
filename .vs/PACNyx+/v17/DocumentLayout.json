@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projects\\pacnyx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\datview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\datview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|c:\\projects\\pacnyx\\pacnyx\u002B\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\imgview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\imgview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\ifileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\ifileview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\savepacform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\savepacform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|C:\\projects\\pacnyx\\pacnyx\u002B\\datloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFD0DD7-7E7D-4362-9A45-E13AB973F303}|PACNyx\u002B\\PACNyx\u002B.csproj|solutionrelative:pacnyx\u002B\\datloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMGView.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\IMGView.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\IMGView.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\IMGView.cs",
+              "RelativeToolTip": "PACNyx\u002B\\IMGView.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T01:34:05.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DATView.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\DATView.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\DATView.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\DATView.cs",
+              "RelativeToolTip": "PACNyx\u002B\\DATView.cs",
+              "ViewState": "AgIAAIQDAAAAAAAAAAAYwKYDAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T06:50:43.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\MainForm.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\MainForm.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\MainForm.cs",
+              "RelativeToolTip": "PACNyx\u002B\\MainForm.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAYwPMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:49:31.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFileView.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\IFileView.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\IFileView.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\IFileView.cs",
+              "RelativeToolTip": "PACNyx\u002B\\IFileView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:48:28.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\MainForm.Designer.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\MainForm.Designer.cs",
+              "RelativeToolTip": "PACNyx\u002B\\MainForm.Designer.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAKIAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:50:42.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SavePACForm.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\SavePACForm.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\SavePACForm.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\SavePACForm.cs",
+              "RelativeToolTip": "PACNyx\u002B\\SavePACForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:46:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DATLoading.cs",
+              "DocumentMoniker": "C:\\projects\\pacnyx\\PACNyx\u002B\\DATLoading.cs",
+              "RelativeDocumentMoniker": "PACNyx\u002B\\DATLoading.cs",
+              "ToolTip": "C:\\projects\\pacnyx\\PACNyx\u002B\\DATLoading.cs",
+              "RelativeToolTip": "PACNyx\u002B\\DATLoading.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAlwB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T01:30:31.595Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
