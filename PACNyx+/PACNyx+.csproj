@@ -33,7 +33,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="PACNyx">
-      <HintPath>..\..\..\applications\PACNyx+ version 1.0c\PACNyx+_1_0_0_6\PACNyx.dll</HintPath>
+      <HintPath>PACNyx.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
